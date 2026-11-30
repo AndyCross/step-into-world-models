@@ -12,6 +12,7 @@ Each script prints every number in its post. Add `csv` to also write the post's 
 |---|---|---|
 | `tools/heater_fit.ts` | [103, Learning the Heater From Its Own Logs](https://stepinto.dev/posts/world-models-103/) | Records 4,800 logged steps from a simulated room and fits four weights by gradient descent |
 | `tools/heater_door_fit.ts` | [104, Latent State Is the Fields You Never Logged](https://stepinto.dev/posts/world-models-104/) | Adds a door the logger never records, and a model with one private field trained by backpropagation through time |
+| `tools/office_fit.ts` | [105, The Model Found the Warm-Up I Never Logged](https://stepinto.dev/posts/world-models-105/) | Fits the 103 and 104 models to six and a half months of hourly readings from a real office, in `static/data/office-hourly.csv`. `tools/office_export.sh` shows how that file was made |
 | `tools/heater_llm.ts` | [106, How a World Model Differs From an LLM](https://stepinto.dev/posts/world-models-106/) | Asks Claude the same questions, with and without the logs and with the 104 model as a tool, then scores the answers |
 | `tools/heater_plan.ts` | [107, Planning Against the Model](https://stepinto.dev/posts/world-models-107/) | The physics-shaped model, then exhaustive search, random shooting, the cross-entropy method and replanning every step |
 | `tools/heater_band.ts` | [108, When the Model Doesn't Know](https://stepinto.dev/posts/world-models-108/) | Eight bootstrap copies of the model, the band they draw, and a planner told the coldest copy |
